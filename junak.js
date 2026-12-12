@@ -1,8 +1,10 @@
 /* ============================================================
    JUNAK website
    ▼▼▼ PASTE YOUR SUPABASE DETAILS HERE (only these 2 lines) ▼▼▼ */
-const SUPABASE_URL = "PASTE_YOUR_PROJECT_URL_HERE";          // looks like https://abcd.supabase.co
-const SUPABASE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";      // starts with sb_publishable_
+const SUPABASE_URL = "https://yqepqbyiaapsshxggrdq.supabase.co";
+          // looks like https://abcd.supabase.co
+const SUPABASE_KEY = "sb_publishable_G5uI6Ztxx6k-CiKGBNG0oA_LVH9jsDG";
+      // starts with sb_publishable_
 /* ▲▲▲ Never paste a "secret" or "service_role" key here ▲▲▲
    ============================================================ */
 
